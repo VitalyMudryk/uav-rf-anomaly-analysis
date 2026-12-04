@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE та ОС
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Локальні налаштування та секрети
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Початкові журнали та локальні дані (не для публікації)
+/raw/
+/raw_data/
+/private/
+/data/raw/
+*.bbl
+*.bfl
+*.BBL
+*.BFL
+
+# Локально згенеровані результати (архів у results/ зберігається)
+04_ml_results/
